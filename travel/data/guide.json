@@ -1,0 +1,1220 @@
+[
+ {
+  "name": "Manali",
+  "region": "Himachal Pradesh",
+  "lat": 32.2432,
+  "lon": 77.1892,
+  "attractions": [
+   {
+    "name": "Hadimba Temple",
+    "area": "Manali town",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Old Manali and Manu Temple",
+    "area": "Manali town",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Mall Road",
+    "area": "Manali town",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Vashisht hot springs and village",
+    "area": "Vashisht",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Jogini Falls walk",
+    "area": "Vashisht",
+    "interests": [
+     "Nature",
+     "Adventure"
+    ],
+    "hours": 3,
+    "hidden": true
+   },
+   {
+    "name": "Solang Valley",
+    "area": "Solang",
+    "interests": [
+     "Adventure",
+     "Mountains",
+     "Nature"
+    ],
+    "hours": 5,
+    "hidden": false
+   },
+   {
+    "name": "Atal Tunnel and Sissu",
+    "area": "Lahaul",
+    "interests": [
+     "Mountains",
+     "Nature"
+    ],
+    "hours": 6,
+    "hidden": false,
+    "note": "Snow can close the road at short notice; check locally."
+   },
+   {
+    "name": "Rohtang Pass",
+    "area": "Rohtang",
+    "interests": [
+     "Mountains",
+     "Adventure"
+    ],
+    "hours": 7,
+    "hidden": false,
+    "closed_months": [
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "note": "Permit needed; usually open about May to November."
+   },
+   {
+    "name": "Naggar Castle and Roerich gallery",
+    "area": "Naggar",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 4,
+    "hidden": true
+   },
+   {
+    "name": "Hampta village walk",
+    "area": "Prini",
+    "interests": [
+     "Mountains",
+     "Nature",
+     "Adventure"
+    ],
+    "hours": 4,
+    "hidden": true
+   }
+  ]
+ },
+ {
+  "name": "Goa",
+  "region": "Goa",
+  "lat": 15.4909,
+  "lon": 73.8278,
+  "attractions": [
+   {
+    "name": "Calangute and Baga beaches",
+    "area": "North Goa",
+    "interests": [
+     "Beaches",
+     "Adventure"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Fort Aguada",
+    "area": "North Goa",
+    "interests": [
+     "Culture",
+     "Beaches"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Chapora Fort and Vagator Beach",
+    "area": "North Goa",
+    "interests": [
+     "Beaches",
+     "Culture"
+    ],
+    "hours": 3,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Basilica of Bom Jesus and Se Cathedral",
+    "area": "Old Goa",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Fontainhas Latin Quarter",
+    "area": "Panaji",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": true
+   },
+   {
+    "name": "Dudhsagar Falls",
+    "area": "East Goa",
+    "interests": [
+     "Nature",
+     "Adventure"
+    ],
+    "hours": 7,
+    "hidden": false,
+    "note": "Jeep access usually stops in the monsoon; check locally."
+   },
+   {
+    "name": "Palolem Beach",
+    "area": "South Goa",
+    "interests": [
+     "Beaches"
+    ],
+    "hours": 4,
+    "hidden": false
+   },
+   {
+    "name": "Butterfly Beach by boat",
+    "area": "South Goa",
+    "interests": [
+     "Beaches",
+     "Nature"
+    ],
+    "hours": 3,
+    "hidden": true
+   },
+   {
+    "name": "Divar Island by ferry",
+    "area": "Old Goa",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 3,
+    "hidden": true
+   },
+   {
+    "name": "Spice plantation at Ponda",
+    "area": "East Goa",
+    "interests": [
+     "Nature",
+     "Culture"
+    ],
+    "hours": 3,
+    "hidden": false
+   }
+  ]
+ },
+ {
+  "name": "Jaipur",
+  "region": "Rajasthan",
+  "lat": 26.9124,
+  "lon": 75.7873,
+  "attractions": [
+   {
+    "name": "Amber Fort",
+    "area": "Amer",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Panna Meena ka Kund stepwell",
+    "area": "Amer",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1,
+    "hidden": true
+   },
+   {
+    "name": "Jaigarh Fort",
+    "area": "Amer",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "City Palace",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Hawa Mahal",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1,
+    "hidden": false
+   },
+   {
+    "name": "Jantar Mantar",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": false
+   },
+   {
+    "name": "Johari and Bapu Bazaars",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Nahargarh Fort at sunset",
+    "area": "Nahargarh",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Galta Ji temple",
+    "area": "East Jaipur",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": true
+   },
+   {
+    "name": "Albert Hall Museum",
+    "area": "South Jaipur",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Jhalana leopard safari",
+    "area": "South Jaipur",
+    "interests": [
+     "Nature",
+     "Adventure"
+    ],
+    "hours": 3,
+    "hidden": true,
+    "note": "Book ahead."
+   }
+  ]
+ },
+ {
+  "name": "Udaipur",
+  "region": "Rajasthan",
+  "lat": 24.5854,
+  "lon": 73.7125,
+  "attractions": [
+   {
+    "name": "City Palace",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Lake Pichola boat ride",
+    "area": "Old city",
+    "interests": [
+     "Nature",
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Jagdish Temple",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1,
+    "hidden": false
+   },
+   {
+    "name": "Bagore ki Haveli folk show",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Saheliyon ki Bari",
+    "area": "Fateh Sagar",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 1.5,
+    "hidden": false
+   },
+   {
+    "name": "Fateh Sagar Lake",
+    "area": "Fateh Sagar",
+    "interests": [
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Sajjangarh Monsoon Palace",
+    "area": "Sajjangarh",
+    "interests": [
+     "Culture",
+     "Mountains",
+     "Nature"
+    ],
+    "hours": 2.5,
+    "hidden": false
+   },
+   {
+    "name": "Kumbhalgarh Fort",
+    "area": "Kumbhalgarh",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 7,
+    "hidden": false
+   },
+   {
+    "name": "Badi Lake and Bahubali Hill",
+    "area": "Badi",
+    "interests": [
+     "Nature",
+     "Adventure"
+    ],
+    "hours": 3,
+    "hidden": true
+   },
+   {
+    "name": "Eklingji and Nagda temples",
+    "area": "Eklingji",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 3,
+    "hidden": true
+   }
+  ]
+ },
+ {
+  "name": "Rishikesh",
+  "region": "Uttarakhand",
+  "lat": 30.0869,
+  "lon": 78.2676,
+  "attractions": [
+   {
+    "name": "River rafting on the Ganga",
+    "area": "Shivpuri",
+    "interests": [
+     "Adventure",
+     "Nature"
+    ],
+    "hours": 4,
+    "hidden": false,
+    "closed_months": [
+     7,
+     8
+    ],
+    "note": "Normally closed in the monsoon."
+   },
+   {
+    "name": "Ganga aarti at Triveni Ghat",
+    "area": "Rishikesh town",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Lakshman Jhula area and Tera Manzil temple",
+    "area": "Tapovan",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Beatles Ashram",
+    "area": "Swargashram",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Neer Garh Waterfall",
+    "area": "Tapovan",
+    "interests": [
+     "Nature",
+     "Adventure"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Kunjapuri Temple sunrise",
+    "area": "Kunjapuri",
+    "interests": [
+     "Mountains",
+     "Culture"
+    ],
+    "hours": 4,
+    "hidden": true
+   },
+   {
+    "name": "Bungee jump at Mohan Chatti",
+    "area": "Mohan Chatti",
+    "interests": [
+     "Adventure"
+    ],
+    "hours": 4,
+    "hidden": false
+   },
+   {
+    "name": "Vashishta Gufa",
+    "area": "Shivpuri",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": true
+   },
+   {
+    "name": "Haridwar and Har Ki Pauri",
+    "area": "Haridwar",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 5,
+    "hidden": false
+   }
+  ]
+ },
+ {
+  "name": "Munnar",
+  "region": "Kerala",
+  "lat": 10.0889,
+  "lon": 77.0595,
+  "attractions": [
+   {
+    "name": "Eravikulam National Park",
+    "area": "Rajamala",
+    "interests": [
+     "Nature",
+     "Mountains"
+    ],
+    "hours": 4,
+    "hidden": false,
+    "closed_months": [
+     2,
+     3
+    ],
+    "note": "Usually closed for calving around February and March."
+   },
+   {
+    "name": "Tea Museum",
+    "area": "Munnar town",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": false,
+    "closed_days": [
+     0
+    ]
+   },
+   {
+    "name": "Mattupetty Dam and Echo Point",
+    "area": "Mattupetty",
+    "interests": [
+     "Nature"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Top Station viewpoint",
+    "area": "Top Station",
+    "interests": [
+     "Mountains",
+     "Nature"
+    ],
+    "hours": 4,
+    "hidden": false
+   },
+   {
+    "name": "Kolukkumalai sunrise jeep ride",
+    "area": "Suryanelli",
+    "interests": [
+     "Mountains",
+     "Adventure"
+    ],
+    "hours": 6,
+    "hidden": true
+   },
+   {
+    "name": "Lakkam Waterfalls",
+    "area": "Marayoor road",
+    "interests": [
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": true
+   },
+   {
+    "name": "Pothamedu viewpoint",
+    "area": "Munnar town",
+    "interests": [
+     "Mountains",
+     "Nature"
+    ],
+    "hours": 1.5,
+    "hidden": false
+   },
+   {
+    "name": "Marayoor dolmens and sandalwood forest",
+    "area": "Marayoor road",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 4,
+    "hidden": true
+   }
+  ]
+ },
+ {
+  "name": "Shimla",
+  "region": "Himachal Pradesh",
+  "lat": 31.1048,
+  "lon": 77.1734,
+  "attractions": [
+   {
+    "name": "The Ridge and Mall Road",
+    "area": "Shimla town",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Jakhoo Temple",
+    "area": "Shimla town",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Viceregal Lodge",
+    "area": "Summer Hill",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "closed_days": [
+     0
+    ]
+   },
+   {
+    "name": "Kufri",
+    "area": "Kufri",
+    "interests": [
+     "Mountains",
+     "Adventure"
+    ],
+    "hours": 4,
+    "hidden": false
+   },
+   {
+    "name": "Kalka to Shimla toy train section",
+    "area": "Shimla town",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Chadwick Falls",
+    "area": "Summer Hill",
+    "interests": [
+     "Nature"
+    ],
+    "hours": 2.5,
+    "hidden": true
+   },
+   {
+    "name": "Mashobra and Craignano",
+    "area": "Mashobra",
+    "interests": [
+     "Nature",
+     "Mountains"
+    ],
+    "hours": 4,
+    "hidden": true
+   },
+   {
+    "name": "Naldehra",
+    "area": "Naldehra",
+    "interests": [
+     "Nature",
+     "Mountains"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Tattapani hot springs",
+    "area": "Tattapani",
+    "interests": [
+     "Nature",
+     "Adventure"
+    ],
+    "hours": 6,
+    "hidden": true
+   }
+  ]
+ },
+ {
+  "name": "Leh",
+  "region": "Ladakh",
+  "lat": 34.1526,
+  "lon": 77.5771,
+  "attractions": [
+   {
+    "name": "Rest and acclimatise in Leh",
+    "area": "Leh town",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 4,
+    "hidden": false,
+    "note": "Take it easy for the first day or two: Leh is at about 3,500 m.",
+    "first": true
+   },
+   {
+    "name": "Shanti Stupa and Leh Palace",
+    "area": "Leh town",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Leh Main Bazaar",
+    "area": "Leh town",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Thiksey and Hemis monasteries",
+    "area": "Indus Valley",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 5,
+    "hidden": false
+   },
+   {
+    "name": "Magnetic Hill and Indus-Zanskar confluence",
+    "area": "Nimmu",
+    "interests": [
+     "Nature",
+     "Mountains"
+    ],
+    "hours": 4,
+    "hidden": false
+   },
+   {
+    "name": "Pangong Lake",
+    "area": "Pangong",
+    "interests": [
+     "Nature",
+     "Mountains"
+    ],
+    "hours": 10,
+    "hidden": false,
+    "closed_months": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "note": "Permit needed. Snow can close the road at short notice; check locally."
+   },
+   {
+    "name": "Nubra Valley and Khardung La",
+    "area": "Nubra",
+    "interests": [
+     "Mountains",
+     "Adventure"
+    ],
+    "hours": 10,
+    "hidden": false,
+    "closed_months": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "note": "Permit needed. Snow can close the road at short notice; check locally."
+   },
+   {
+    "name": "Alchi monastery",
+    "area": "Alchi",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 6,
+    "hidden": true
+   },
+   {
+    "name": "Phyang village and monastery",
+    "area": "Phyang",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 3,
+    "hidden": true
+   }
+  ]
+ },
+ {
+  "name": "Varanasi",
+  "region": "Uttar Pradesh",
+  "lat": 25.3176,
+  "lon": 82.9739,
+  "attractions": [
+   {
+    "name": "Sunrise boat ride on the Ganga",
+    "area": "Ghats",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Ganga aarti at Dashashwamedh Ghat",
+    "area": "Ghats",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Kashi Vishwanath Temple",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2.5,
+    "hidden": false
+   },
+   {
+    "name": "Sarnath",
+    "area": "Sarnath",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 4,
+    "hidden": false,
+    "note": "The site museum is closed on Fridays."
+   },
+   {
+    "name": "Assi Ghat morning programme",
+    "area": "Ghats",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": false
+   },
+   {
+    "name": "Ramnagar Fort",
+    "area": "Ramnagar",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2.5,
+    "hidden": true
+   },
+   {
+    "name": "Bharat Kala Bhavan at BHU",
+    "area": "BHU",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": true,
+    "closed_days": [
+     6
+    ]
+   },
+   {
+    "name": "Weavers' lanes at Madanpura",
+    "area": "Old city",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": true
+   }
+  ]
+ },
+ {
+  "name": "Agra",
+  "region": "Uttar Pradesh",
+  "lat": 27.1767,
+  "lon": 78.0081,
+  "attractions": [
+   {
+    "name": "Taj Mahal",
+    "area": "Taj Ganj",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 3,
+    "hidden": false,
+    "closed_days": [
+     4
+    ],
+    "note": "Closed on Fridays."
+   },
+   {
+    "name": "Agra Fort",
+    "area": "Agra Fort",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2.5,
+    "hidden": false
+   },
+   {
+    "name": "Mehtab Bagh at sunset",
+    "area": "Yamuna bank",
+    "interests": [
+     "Culture",
+     "Nature"
+    ],
+    "hours": 1.5,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Itimad-ud-Daulah",
+    "area": "Yamuna bank",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": true
+   },
+   {
+    "name": "Fatehpur Sikri",
+    "area": "Fatehpur Sikri",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 5,
+    "hidden": false
+   },
+   {
+    "name": "Sikandra, Akbar's Tomb",
+    "area": "Sikandra",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Kinari Bazaar",
+    "area": "Agra Fort",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": true,
+    "evening": true
+   }
+  ]
+ },
+ {
+  "name": "Darjeeling",
+  "region": "West Bengal",
+  "lat": 27.041,
+  "lon": 88.2663,
+  "attractions": [
+   {
+    "name": "Tiger Hill sunrise",
+    "area": "Ghum",
+    "interests": [
+     "Mountains",
+     "Nature"
+    ],
+    "hours": 3,
+    "hidden": false
+   },
+   {
+    "name": "Batasia Loop and Ghum Monastery",
+    "area": "Ghum",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Darjeeling Himalayan Railway joy ride",
+    "area": "Darjeeling town",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 2.5,
+    "hidden": false
+   },
+   {
+    "name": "Padmaja Naidu Zoo and Mountaineering Institute",
+    "area": "Darjeeling town",
+    "interests": [
+     "Nature",
+     "Mountains",
+     "Adventure"
+    ],
+    "hours": 3,
+    "hidden": false,
+    "closed_days": [
+     3
+    ]
+   },
+   {
+    "name": "Happy Valley Tea Estate",
+    "area": "Darjeeling town",
+    "interests": [
+     "Nature",
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false
+   },
+   {
+    "name": "Chowrasta and Mall Road",
+    "area": "Darjeeling town",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Peace Pagoda",
+    "area": "Darjeeling town",
+    "interests": [
+     "Culture",
+     "Mountains"
+    ],
+    "hours": 1.5,
+    "hidden": false
+   },
+   {
+    "name": "Lamahatta eco park",
+    "area": "Lamahatta",
+    "interests": [
+     "Nature",
+     "Mountains"
+    ],
+    "hours": 3,
+    "hidden": true
+   },
+   {
+    "name": "Mirik Lake and Pashupati market",
+    "area": "Mirik",
+    "interests": [
+     "Nature",
+     "Culture"
+    ],
+    "hours": 6,
+    "hidden": true
+   }
+  ]
+ },
+ {
+  "name": "Mumbai",
+  "region": "Maharashtra",
+  "lat": 19.076,
+  "lon": 72.8777,
+  "attractions": [
+   {
+    "name": "Gateway of India and Colaba",
+    "area": "South Mumbai",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2.5,
+    "hidden": false
+   },
+   {
+    "name": "Elephanta Caves",
+    "area": "South Mumbai",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 5,
+    "hidden": false,
+    "closed_days": [
+     0
+    ]
+   },
+   {
+    "name": "Marine Drive",
+    "area": "South Mumbai",
+    "interests": [
+     "Beaches",
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+    "area": "South Mumbai",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 2.5,
+    "hidden": false
+   },
+   {
+    "name": "Kanheri Caves and Sanjay Gandhi National Park",
+    "area": "Borivali",
+    "interests": [
+     "Nature",
+     "Culture",
+     "Adventure"
+    ],
+    "hours": 5,
+    "hidden": true,
+    "closed_days": [
+     0
+    ]
+   },
+   {
+    "name": "Bandra Fort and Bandstand",
+    "area": "Bandra",
+    "interests": [
+     "Beaches",
+     "Culture"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   },
+   {
+    "name": "Khotachiwadi heritage lanes",
+    "area": "Girgaon",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": true
+   },
+   {
+    "name": "Banganga Tank",
+    "area": "Malabar Hill",
+    "interests": [
+     "Culture"
+    ],
+    "hours": 1.5,
+    "hidden": true
+   },
+   {
+    "name": "Juhu Beach",
+    "area": "Juhu",
+    "interests": [
+     "Beaches"
+    ],
+    "hours": 2,
+    "hidden": false,
+    "evening": true
+   }
+  ]
+ }
+]
