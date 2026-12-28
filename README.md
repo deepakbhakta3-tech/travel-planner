@@ -77,6 +77,11 @@ Tests use no network. To run them on Postgres, set `TEST_DATABASE_URL` to an **e
 - Train options use the nearest main station, not a timetable.
 - Hotels are priced for two adults a room. Large families should check room sizes.
 
+## Live Demo
+
+[Open Travel Planner](https://travel-planner-gugnopugv5hl4jjwcqc7jn.streamlit.app/)
+
+
 ## Data and services
 
 - Airports: [OurAirports](https://ourairports.com/data/) (public domain). Stations: [datameet/railways](https://github.com/datameet/railways) (CC0, 2016).
